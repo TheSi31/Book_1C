@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccountingRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="053ec178-2435-482e-ac8f-77819cb809c6">
+  <producedTypes>
+    <selectionType typeId="4de0445f-7da9-4580-8399-0e0f871cbe7b" valueTypeId="1289ef20-2a19-48bf-aaa2-b5f1497e9061"/>
+    <listType typeId="ef7ec2d0-08e2-4d09-94e3-9889782f083c" valueTypeId="faadeaf8-0fb9-4ed3-afe0-21c69d9ebe0a"/>
+    <managerType typeId="01d093f9-9e6c-45a1-a5ac-4cf0aceaead0" valueTypeId="99527e77-8506-47a2-b479-d6340edcbc81"/>
+    <recordSetType typeId="de0a0cdd-79a0-4b6b-828b-9a6e988d3962" valueTypeId="e3728da1-b604-4b83-9481-204fe23ffca7"/>
+    <recordKeyType typeId="c827d1c9-b1d9-4ebf-9236-ee35eb3aaf1c" valueTypeId="8bf5af42-3ae2-4500-9f7d-eaa5838585ee"/>
+    <recordType typeId="ae94e499-d13a-4f83-a0e7-05f2d2a54eef" valueTypeId="ee9873e1-af58-4aa6-8670-9a564e8586ff"/>
+    <extDimensionsType typeId="ce38e8b5-506a-47c9-8c92-08375da476b1" valueTypeId="635afae1-a77e-4843-a4e1-0fe13a57df8c"/>
+  </producedTypes>
+  <name>Управленческий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управленческий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <chartOfAccounts>ChartOfAccounts.Основной</chartOfAccounts>
+  <correspondence>true</correspondence>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="ba0dd66f-b154-4ad3-92fb-983925adfbdb">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <balance>true</balance>
+  </resources>
+  <resources uuid="065b0b9d-214d-43c4-a042-358418d6092c">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <accountingFlag>ChartOfAccounts.Основной.AccountingFlag.Количественный</accountingFlag>
+    <extDimensionAccountingFlag>ChartOfAccounts.Основной.ExtDimensionAccountingFlag.Количественный</extDimensionAccountingFlag>
+  </resources>
+</mdclass:AccountingRegister>

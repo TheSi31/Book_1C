@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="24b69d48-ddf2-4ff0-b744-b921cbec6514">
+  <producedTypes>
+    <objectType typeId="0243626a-5ae0-4d2b-80e3-912b0a3b92b1" valueTypeId="916bcb28-015f-4e04-90ab-bb19800e3a6d"/>
+    <refType typeId="7b9a2c88-a2cb-4958-9595-3bcf1e49e4c8" valueTypeId="dfd16994-8b91-4f97-8cad-17b843c92539"/>
+    <selectionType typeId="9808c633-719e-4d3d-80e8-d0a1d1396ef9" valueTypeId="8b05e2af-82ad-416d-9856-31ee450f5389"/>
+    <listType typeId="f2d6c632-98a8-4e71-97ca-7d6a4ccdfb4d" valueTypeId="df5c239d-8fd8-4374-98ee-847e3991fca1"/>
+    <managerType typeId="44b267df-09cc-4d5c-a4b4-908cf399ea82" valueTypeId="ed71a31e-12ff-4694-aff7-625d5029d994"/>
+    <containerType typeId="6e7991c0-eb85-4565-ba92-e673fcf6d014" valueTypeId="1ecb0201-96f5-481c-8a7c-9af5b19c5b40"/>
+  </producedTypes>
+  <name>ВидыСубконто</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды субконто</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ВидыСубконто.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ВидыСубконто.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <type>
+    <types>CatalogRef.Клиенты</types>
+    <types>CatalogRef.Субконто</types>
+    <types>CatalogRef.Номенклатура</types>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="a6a1e6e1-3ce4-4abe-91a4-5dd4ae23643a">
+      <name>Материалы</name>
+      <description>Материалы</description>
+      <code>000000001</code>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+    </items>
+    <items id="d99fa32a-5e14-4005-9cae-d1fe6d4578f3">
+      <name>Клиенты</name>
+      <description>Клиенты</description>
+      <code>000000002</code>
+      <type>
+        <types>CatalogRef.Клиенты</types>
+      </type>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>
