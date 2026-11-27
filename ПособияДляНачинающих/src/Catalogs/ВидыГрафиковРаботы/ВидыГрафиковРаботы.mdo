@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="50185987-c3a8-4652-98e9-fbdcfb20992e">
+  <producedTypes>
+    <objectType typeId="f582d406-5d39-4185-b066-64db2f4410dd" valueTypeId="2e2ad6bc-abda-40b9-bccc-6c37200b185c"/>
+    <refType typeId="b9dc5f24-3b30-4b13-a3d9-0a7db41b7ecf" valueTypeId="c51daced-9bb2-45bc-b6a9-2fb433ac8d67"/>
+    <selectionType typeId="538c295e-358c-4c0b-ac08-95f940249b3d" valueTypeId="6be9d013-141d-4c82-8650-2ee4a4f0f143"/>
+    <listType typeId="43a03f73-9202-4498-b7e8-ec25930d50c6" valueTypeId="88bcf0a2-d2e0-48f3-9a30-e5e3d738cde8"/>
+    <managerType typeId="c4e11251-4372-4f9b-b2bc-916534bd3579" valueTypeId="615df209-8074-48f7-b801-5d1172293b17"/>
+  </producedTypes>
+  <name>ВидыГрафиковРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды графиков работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыГрафиковРаботы.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ВидыГрафиковРаботы.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="edc4c934-595e-476b-8976-5a8b6f249d00">
+      <name>ГрафикАдминистрации</name>
+      <description>График администрации</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="017fdb63-0494-4d80-8437-338c272e3970">
+      <name>ГрафикМастеров</name>
+      <description>График мастеров</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
