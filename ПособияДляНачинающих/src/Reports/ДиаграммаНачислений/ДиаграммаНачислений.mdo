@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ef030d80-5d57-4996-a579-53f3bfb3591e">
+  <producedTypes>
+    <objectType typeId="9530f60a-1def-4d96-8d5a-3debd203cebb" valueTypeId="d6643a0a-e437-4f17-9bba-7ba085eb094d"/>
+    <managerType typeId="fe897d3c-89cc-44ef-9c7f-ad8a8db62c5a" valueTypeId="4ced8916-b2f5-4ef8-ad32-3f0ac32d41cc"/>
+  </producedTypes>
+  <name>ДиаграммаНачислений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Диаграмма начислений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ДиаграммаНачислений.Form.ФормаОтчета</defaultForm>
+  <forms uuid="23d0442a-2279-428c-ac0e-272cd5ebe1d1">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Report>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="323593a3-2a18-4cd5-afd1-6f123c5d61c1">
+  <producedTypes>
+    <objectType typeId="dacfe65f-c1ff-46aa-961d-ae58a912a81e" valueTypeId="5f6ffb9a-94bf-4aa7-9129-f592eccbd25c"/>
+    <managerType typeId="bb0a7bc3-1af3-4bbb-87d8-fffb235939a5" valueTypeId="f4a0a17b-ec1d-4c4d-9419-f8c1357ba98a"/>
+  </producedTypes>
+  <name>НачисленияСотрудникам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисления сотрудникам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.НачисленияСотрудникам.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.НачисленияСотрудникам.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="de3ddc78-6b5f-4b2c-bf5c-ba3bfd4f1b29">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="35e5c67e-0afc-492c-ad04-1b611469867f">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

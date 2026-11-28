@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="787e01c5-6475-4ac3-ab37-b77b0f2933cd">
+  <producedTypes>
+    <objectType typeId="c270442c-1553-4756-9d20-d034aa2eb702" valueTypeId="95effb59-10cf-4f0e-b94f-432d9d100939"/>
+    <managerType typeId="9f19a4d5-ca8b-411f-b55e-ae95ded4a905" valueTypeId="02645813-8f68-4a44-bc1d-b993187c5b77"/>
+  </producedTypes>
+  <name>Перерасчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перерасчет</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.Перерасчет.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="93b7fb6d-64d5-40fd-ab15-452c815946bc">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
