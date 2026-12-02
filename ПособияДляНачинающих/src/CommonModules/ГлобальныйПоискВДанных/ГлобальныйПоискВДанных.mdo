@@ -6,4 +6,5 @@
     <value>Глобальный поиск в данных</value>
   </synonym>
   <server>true</server>
+  <serverCall>true</serverCall>
 </mdclass:CommonModule>

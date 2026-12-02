@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e709b74c-238d-47e6-b3e0-ab58e1f7520c">
+  <name>Мастер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мастер</value>
+  </synonym>
+</mdclass:Role>
