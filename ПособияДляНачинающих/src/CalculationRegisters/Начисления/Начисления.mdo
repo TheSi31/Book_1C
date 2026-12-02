@@ -23,6 +23,10 @@
   <scheduleDate>InformationRegister.ГрафикиРаботы.Dimension.Дата</scheduleDate>
   <chartOfCalculationTypes>ChartOfCalculationTypes.ОсновныеНачисления</chartOfCalculationTypes>
   <dataLockControlMode>Managed</dataLockControlMode>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Движение в регистре Начисления</value>
+  </extendedListPresentation>
   <resources uuid="c98c1bb8-e642-4029-bea2-35eac3127473">
     <name>Результат</name>
     <synonym>
